@@ -1,7 +1,6 @@
 
 import 'package:flutter/material.dart';
-import 'app_theme.dart';
-import 'responsive_profile.dart';
+import 'assets_media.dart';
 
 void main() {
   runApp(const MyApp());
@@ -14,11 +13,15 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Responsive Profile',
-      theme: AppTheme.lightTheme,
-      darkTheme: AppTheme.darkTheme,
-      themeMode: ThemeMode.system,
-      home: const ResponsiveProfile(),
+      title: 'Assets dan Media',
+      theme: ThemeData(
+        useMaterial3: true,
+        fontFamily: 'Poppins',
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: Colors.blue,
+        ),
+      ),
+      home: const AssetsMedia(),
     );
   }
 }
